@@ -30,7 +30,7 @@ Use **Stripe test keys** on Preview deployments and live keys on Production only
 1. Vercel project + Postgres (Neon) database; `npm run db:setup` against it; set all env vars (test keys first).
 2. On a Preview deployment: book + join a membership with Stripe **test** cards; check emails and `/admin/`.
 3. In each shop's Stripe account, note the webhook endpoint `https://www.pineappleautospa.com/api/webhook.php?location=<shop>` and its signing secret → `STRIPE_WEBHOOK_SECRET_<SHOP>`. The URL stays the same, so Stripe needs no change.
-4. Switch-over day: turn online booking off in the old admin (Settings), export the live database from Hostinger (phpMyAdmin → Export → SQL), then
+4. Switch-over day: turn online booking off in the old admin (Settings) and **wait 35 minutes** (the longest a Stripe checkout started on the old site stays open, so every payment in flight lands in the old database first). Then export the live database from Hostinger (phpMyAdmin → Export → SQL) and run
    `DATABASE_URL=… npx tsx scripts/import-mysql.ts backup.sql --dry-run` and, if it looks right, again without `--dry-run`.
 5. Point the domain to Vercel: change only the `@` and `www` records at Hostinger DNS. **Leave the MX and TXT (Titan email) records alone.**
 6. Make one real booking and one membership, refund them in Stripe. Keep Hostinger running a few days (Stripe retries webhooks for up to 3 days; anything paid during DNS propagation is caught by the old server — re-import or enter by hand).
