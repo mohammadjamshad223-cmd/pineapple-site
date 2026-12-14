@@ -34,9 +34,9 @@ export function WashPackages({ catalog, compact = false }: { catalog: Catalog; c
           const featured = p.id === "executive";
           return (
             <article key={p.id} className={`card relative flex flex-col overflow-hidden ${featured ? "ring-2 ring-gold" : ""}`}>
-              {!compact && h && (
-                <div className="relative hidden aspect-[16/9] sm:block">
-                  <Image src={h.image} alt="" fill sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" className="object-cover" />
+              {h && (
+                <div className={`relative aspect-[16/9] ${compact ? "hidden sm:block" : ""}`}>
+                  <Image src={h.image} alt={`${p.name}: ${h.tagline}`} fill sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" className="object-cover" />
                 </div>
               )}
               <div className="flex flex-1 flex-col p-6">

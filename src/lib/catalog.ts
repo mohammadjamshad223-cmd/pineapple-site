@@ -53,28 +53,28 @@ export const PACKAGE_HIGHLIGHTS: Record<string, { tagline: string; points: strin
   exterior: {
     tagline: "Quick exterior refresh with a clean hand wash and dry.",
     points: ["Hand wash & dry exterior", "Spot-free rinse", "Door jamb wipe-down", "Tire shine"],
-    image: "/images/business/hand-wash-bmw-m3-houston.jpg",
+    image: "/images/packages/exterior.jpg",
   },
   starter: {
     tagline: "A practical inside-and-out clean for everyday maintenance.",
     points: ["Hand wash & dry exterior", "Exterior & interior windows", "Vacuum interior & tire dressing", "Dash, console & door wipe-down"],
-    image: "/images/business/hand-drying-sedan-north-houston.jpg",
+    image: "/images/packages/starter.jpg",
   },
   deluxe: {
     tagline: "Deep clean for drivers who want a noticeably better finish.",
     points: ["Hand wash & dry exterior", "Vacuum interior", "Deep wipe — dash, console, doors & seats", "Trim and interior dressing"],
-    image: "/images/business/interior-detailing-civic-houston.jpg",
+    image: "/images/packages/deluxe.jpg",
   },
   executive: {
     tagline: "Full premium interior and exterior detailing with added protection.",
     points: ["Interior + exterior full detail", "Rubber floor mats deep clean", "Wheel wash", "Sealant wax", "Leather protectant & conditioner"],
-    image: "/images/business/corvette-g63-detailing-montrose-houston.jpg",
+    image: "/images/packages/executive.jpg",
     badge: "Most popular",
   },
   detail_clean: {
     tagline: "Our deepest full-detail package for a major refresh.",
     points: ["Hand wash & dry exterior", "Sealant wax", "Complete interior detail", "Engine clean", "Clay bar treatment", "Headliner clean", "Interior shampoo & conditioning"],
-    image: "/images/business/interior-detailing-g63-red-leather.jpg",
+    image: "/images/packages/detail-clean.jpg",
     badge: "Premium detail",
   },
 };

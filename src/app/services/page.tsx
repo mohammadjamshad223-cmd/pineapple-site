@@ -33,7 +33,7 @@ export default async function Services() {
       <section className="py-16">
         <div className="container-x">
           <h2 className="h-section mb-8">Wash &amp; detail packages</h2>
-          <WashPackages catalog={catalog} compact />
+          <WashPackages catalog={catalog} />
         </div>
       </section>
 
