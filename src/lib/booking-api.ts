@@ -1,9 +1,8 @@
 "use client";
-// Browser-side client for the booking server. Request and response shapes match the old site exactly,
-// so the same server (today: the PHP API on Hostinger; later: our own API on Vercel) works unchanged.
+// Browser-side client for the booking server (src/app/api/[file]/route.ts). Same request and response shapes as the old site.
 import type { Catalog, VehicleSize } from "@/lib/catalog";
 
-const BASE = process.env.NEXT_PUBLIC_BOOKING_API_BASE ?? "/api/booking";
+const BASE = process.env.NEXT_PUBLIC_BOOKING_API_BASE ?? "/api";
 
 export class ApiError extends Error {
   status: number;

@@ -2,7 +2,8 @@ import Link from "next/link";
 import { Html, metaFor } from "@/components/article";
 import { Breadcrumbs, CtaBand, Faqs, JsonLd } from "@/components/blocks";
 import { Arrow, Check } from "@/components/icons";
-import { getCatalog, money } from "@/lib/catalog";
+import { money } from "@/lib/catalog";
+import { getCatalog } from "@/lib/catalog-server";
 import { getPage } from "@/lib/content";
 
 const page = getPage("/memberships/");

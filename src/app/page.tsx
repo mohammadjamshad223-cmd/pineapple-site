@@ -3,7 +3,8 @@ import Link from "next/link";
 import { WashPackages } from "@/components/packages";
 import { BookButtons, CtaBand, Faqs, JsonLd, LocationCards, RatingPill, Reviews, TrustRow } from "@/components/blocks";
 import { Arrow, Check } from "@/components/icons";
-import { getCatalog, money } from "@/lib/catalog";
+import { money } from "@/lib/catalog";
+import { getCatalog } from "@/lib/catalog-server";
 import { getPage } from "@/lib/content";
 import { LOCATIONS } from "@/lib/site";
 

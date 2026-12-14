@@ -1,4 +1,3 @@
-import snapshot from "@/data/catalog.snapshot.json";
 
 export type VehicleSize = "sedan" | "suv" | "truck";
 export type CatalogItem = {
@@ -36,16 +35,6 @@ export function durationLabel(min: number) {
   if (min < 60) return `${min} min`;
   const h = Math.floor(min / 60), m = min % 60;
   return `${h} hr${h === 1 ? "" : "s"}${m ? ` ${m} min` : ""}`;
-}
-
-/** Live price list from the booking server; falls back to the saved copy if it can't be reached at build time. */
-export async function getCatalog(): Promise<Catalog> {
-  const base = process.env.BOOKING_UPSTREAM ?? "https://www.pineappleautospa.com/api";
-  try {
-    const res = await fetch(`${base}/catalog.php`, { next: { revalidate: 600 } });
-    if (res.ok) return (await res.json()) as Catalog;
-  } catch {}
-  return snapshot as Catalog;
 }
 
 /** What each wash package includes, written for customers (from the old site's package cards). */

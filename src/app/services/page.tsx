@@ -3,7 +3,7 @@ import { metaFor } from "@/components/article";
 import { BookButtons, Breadcrumbs, CtaBand, JsonLd } from "@/components/blocks";
 import { Arrow } from "@/components/icons";
 import { ProtectionAndExtras, WashPackages } from "@/components/packages";
-import { getCatalog } from "@/lib/catalog";
+import { getCatalog } from "@/lib/catalog-server";
 import { getPage } from "@/lib/content";
 import { PHONE, SERVICE_PAGES } from "@/lib/site";
 
