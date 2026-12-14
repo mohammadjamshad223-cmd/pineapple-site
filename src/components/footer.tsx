@@ -6,7 +6,7 @@ import { pagesUnder } from "@/lib/content";
 export function Footer() {
   const areas = pagesUnder("/areas/").map((p) => ({ href: p.path, label: (p.h1 ?? p.title).replace(/^Hand Car Wash & Auto Detailing in /, "") }));
   return (
-    <footer className="bg-night pb-28 text-white/70 md:pb-0">
+    <footer className="bg-night pb-28 text-white/70">
       <div className="container-x grid gap-10 py-16 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
         <div>
           <Logo light />
