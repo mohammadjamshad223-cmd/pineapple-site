@@ -10,3 +10,6 @@ next-env.d.ts
 legacy-export/
 *.sql
 *.sql.gz
+# …except the empty-database setup (table definitions + public prices, no customer data)
+!db/schema.sql
+!db/seed.sql
