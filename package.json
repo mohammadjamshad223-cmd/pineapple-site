@@ -9,7 +9,8 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
-    "db:setup": "psql \"\" -v ON_ERROR_STOP=1 -f db/schema.sql -f db/seed.sql"
+    "db:setup": "psql \"\" -v ON_ERROR_STOP=1 -f db/schema.sql -f db/seed.sql",
+    "admin:create": "tsx scripts/create-admin.ts"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

@@ -5,6 +5,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { MobileBar } from "@/components/mobile-bar";
 import { Analytics } from "@/components/analytics";
+import { PublicOnly } from "@/components/site-chrome";
 import { SITE_URL } from "@/lib/site";
 
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta", display: "swap" });
@@ -22,11 +23,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={jakarta.variable}>
       <body>
-        <Header />
+        {/* The staff admin panel (/admin/) has its own layout: no public header, footer, sticky bar or ad tags. */}
+        <PublicOnly><Header /></PublicOnly>
         <main>{children}</main>
-        <Footer />
+        <PublicOnly><Footer /></PublicOnly>
         <MobileBar />
-        <Analytics />
+        <PublicOnly><Analytics /></PublicOnly>
       </body>
     </html>
   );

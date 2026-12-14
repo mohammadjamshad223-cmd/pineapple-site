@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Arrow, Calendar, Close, Phone, Pin } from "./icons";
 import { LOCATIONS, PHONE } from "@/lib/site";
+import { isAdminPath } from "./site-chrome";
 
 type Sheet = null | "contact" | "directions";
 
@@ -20,7 +21,7 @@ const Chat = ({ className = "h-4 w-4" }: { className?: string }) => (
 /**
  * Sticky BOOK NOW / Call or Text / Directions bar, on every page and screen size.
  * Phones: full-width bar along the bottom. Larger screens: a floating pill, bottom centre.
- * Hidden inside the booking flow so nothing pulls customers away from checkout.
+ * Hidden inside the booking flow so nothing pulls customers away from checkout, and on the staff admin panel.
  */
 export function MobileBar() {
   const path = usePathname();
@@ -40,7 +41,7 @@ export function MobileBar() {
     };
   }, [sheet]);
 
-  if (path?.startsWith("/book")) return null;
+  if (path?.startsWith("/book") || isAdminPath(path)) return null;
 
   // On a shop's own page, Directions goes straight to that shop.
   const here = LOCATIONS.find((l) => path?.startsWith(l.page));

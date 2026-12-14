@@ -5,7 +5,7 @@ import { q, qv, setting, type Exec, pool } from "./db";
 import type { Location } from "./shop";
 import { addDays, hhmm, minutesOf, nowUtc, validDay, wallClock, weekday } from "./time";
 
-async function occupiedRanges(locationId: string, day: string, db: Exec): Promise<[number, number][]> {
+export async function occupiedRanges(locationId: string, day: string, db: Exec = pool()): Promise<[number, number][]> {
   const rows = await q(
     `SELECT starts_at, ends_at FROM bookings
       WHERE location_id = ? AND starts_at LIKE ?
