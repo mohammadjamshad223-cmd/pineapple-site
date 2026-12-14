@@ -4,12 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "tsx scripts/db-setup.ts && next build",
+    "build": "node scripts/db-setup.mjs && next build",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
-    "db:setup": "tsx scripts/db-setup.ts",
+    "db:setup": "node scripts/db-setup.mjs",
     "admin:create": "tsx scripts/create-admin.ts"
   },
   "dependencies": {
