@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+# Hostinger exports: never commit (secrets + customer data)
+legacy-export/
+*.sql
+*.sql.gz

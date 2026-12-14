@@ -1,0 +1,338 @@
+{
+    "enabled": true,
+    "deposit_percent": 10,
+    "balance_policy": "The remaining balance is paid at your appointment.",
+    "vehicle_sizes": [
+        "sedan",
+        "suv",
+        "truck"
+    ],
+    "locations": [
+        {
+            "id": "shepherd",
+            "name": "Montrose",
+            "address": "3603 S Shepherd Dr, Houston, TX 77098"
+        },
+        {
+            "id": "tidwell",
+            "name": "North Houston",
+            "address": "314 W Tidwell Rd, Houston, TX 77091"
+        }
+    ],
+    "items": [
+        {
+            "id": "exterior",
+            "kind": "package",
+            "category": "wash",
+            "name": "Exterior Only",
+            "description": "Hand wash & dry, spot-free rinse, door jambs, tire shine",
+            "addable": false,
+            "duration_min": 30,
+            "prices": {
+                "sedan": 1499,
+                "suv": 2499,
+                "truck": 3499
+            },
+            "includes": [
+                "tire_shine"
+            ]
+        },
+        {
+            "id": "starter",
+            "kind": "package",
+            "category": "wash",
+            "name": "The Starter",
+            "description": "Exterior wash plus interior vacuum, windows in & out, dash and console wipe-down",
+            "addable": false,
+            "duration_min": 45,
+            "prices": {
+                "sedan": 3499,
+                "suv": 4499,
+                "truck": 5499
+            },
+            "includes": [
+                "tire_shine",
+                "vacuum_carpet"
+            ]
+        },
+        {
+            "id": "deluxe",
+            "kind": "package",
+            "category": "wash",
+            "name": "Deluxe",
+            "description": "Deep interior wipe-down of dash, doors and seats, plus trim dressing",
+            "addable": false,
+            "duration_min": 60,
+            "prices": {
+                "sedan": 5999,
+                "suv": 6999,
+                "truck": 7999
+            },
+            "includes": [
+                "tire_shine",
+                "vacuum_carpet"
+            ]
+        },
+        {
+            "id": "executive",
+            "kind": "package",
+            "category": "wash",
+            "name": "The Executive",
+            "description": "Full interior + exterior detail with sealant wax and leather conditioning",
+            "addable": false,
+            "duration_min": 90,
+            "prices": {
+                "sedan": 7999,
+                "suv": 8999,
+                "truck": 9999
+            },
+            "includes": [
+                "leather_condition",
+                "tire_shine",
+                "vacuum_carpet"
+            ]
+        },
+        {
+            "id": "detail_clean",
+            "kind": "package",
+            "category": "wash",
+            "name": "Detail Clean Package",
+            "description": "Our deepest full detail: clay bar, engine clean, headliner, interior shampoo & conditioning",
+            "addable": false,
+            "duration_min": 240,
+            "prices": {
+                "sedan": 24999,
+                "suv": 27999,
+                "truck": 30999
+            },
+            "includes": [
+                "clay_bar",
+                "engine_bay",
+                "interior_shampoo",
+                "leather_condition",
+                "tire_shine",
+                "vacuum_carpet"
+            ]
+        },
+        {
+            "id": "carbon_tint",
+            "kind": "package",
+            "category": "tint",
+            "name": "Carbon Window Tint",
+            "description": "Carbon film window tint",
+            "addable": true,
+            "duration_min": 120,
+            "prices": {
+                "sedan": 19999,
+                "suv": 19999,
+                "truck": 19999
+            },
+            "includes": []
+        },
+        {
+            "id": "nano_ceramic",
+            "kind": "package",
+            "category": "ceramic",
+            "name": "Nano Ceramic",
+            "description": "Entry ceramic protection: gloss and water beading",
+            "addable": true,
+            "duration_min": 180,
+            "prices": {
+                "sedan": 29999,
+                "suv": 29999,
+                "truck": 29999
+            },
+            "includes": []
+        },
+        {
+            "id": "ceramic",
+            "kind": "package",
+            "category": "ceramic",
+            "name": "Ceramic Coating",
+            "description": "Professional ceramic coating: extreme gloss, hydrophobic and UV protection",
+            "addable": true,
+            "duration_min": 360,
+            "prices": {
+                "sedan": 39999,
+                "suv": 42499,
+                "truck": 44999
+            },
+            "includes": []
+        },
+        {
+            "id": "promo_package",
+            "kind": "package",
+            "category": "ceramic",
+            "name": "Polish + Ceramic Coating Special",
+            "description": "1-step machine polish + 10-year ceramic coating, with clay bar decontamination",
+            "addable": true,
+            "duration_min": 480,
+            "prices": {
+                "sedan": 49999,
+                "suv": 49999,
+                "truck": 49999
+            },
+            "includes": [
+                "clay_bar"
+            ]
+        },
+        {
+            "id": "tire_shine",
+            "kind": "addon",
+            "category": "extra",
+            "name": "Tire Shine",
+            "description": null,
+            "addable": false,
+            "duration_min": 5,
+            "prices": {
+                "sedan": 499,
+                "suv": 499,
+                "truck": 499
+            },
+            "includes": []
+        },
+        {
+            "id": "vacuum_carpet",
+            "kind": "addon",
+            "category": "extra",
+            "name": "Vacuum Carpet Floors",
+            "description": null,
+            "addable": false,
+            "duration_min": 10,
+            "prices": {
+                "sedan": 799,
+                "suv": 799,
+                "truck": 799
+            },
+            "includes": []
+        },
+        {
+            "id": "wheel_detail",
+            "kind": "addon",
+            "category": "extra",
+            "name": "Full Wheel Detail",
+            "description": null,
+            "addable": false,
+            "duration_min": 20,
+            "prices": {
+                "sedan": 2000,
+                "suv": 2000,
+                "truck": 2000
+            },
+            "includes": []
+        },
+        {
+            "id": "engine_bay",
+            "kind": "addon",
+            "category": "extra",
+            "name": "Engine Bay Wash",
+            "description": null,
+            "addable": false,
+            "duration_min": 20,
+            "prices": {
+                "sedan": 2500,
+                "suv": 2500,
+                "truck": 2500
+            },
+            "includes": []
+        },
+        {
+            "id": "leather_condition",
+            "kind": "addon",
+            "category": "extra",
+            "name": "Leather Conditioning",
+            "description": null,
+            "addable": false,
+            "duration_min": 20,
+            "prices": {
+                "sedan": 3500,
+                "suv": 3500,
+                "truck": 3500
+            },
+            "includes": []
+        },
+        {
+            "id": "pet_hair",
+            "kind": "addon",
+            "category": "extra",
+            "name": "Pet Hair Removal",
+            "description": null,
+            "addable": false,
+            "duration_min": 30,
+            "prices": {
+                "sedan": 4000,
+                "suv": 4000,
+                "truck": 4000
+            },
+            "includes": []
+        },
+        {
+            "id": "clay_bar",
+            "kind": "addon",
+            "category": "extra",
+            "name": "Clay Bar Treatment",
+            "description": "Removes embedded contamination before protection",
+            "addable": false,
+            "duration_min": 45,
+            "prices": {
+                "sedan": 6000,
+                "suv": 8000,
+                "truck": 10000
+            },
+            "includes": []
+        },
+        {
+            "id": "headlight_restore",
+            "kind": "addon",
+            "category": "extra",
+            "name": "Headlight Restoration",
+            "description": null,
+            "addable": false,
+            "duration_min": 45,
+            "prices": {
+                "sedan": 8000,
+                "suv": 8000,
+                "truck": 8000
+            },
+            "includes": []
+        },
+        {
+            "id": "interior_shampoo",
+            "kind": "addon",
+            "category": "extra",
+            "name": "Interior Shampoo & Extraction",
+            "description": "Hot-water extraction for carpet and cloth seats",
+            "addable": false,
+            "duration_min": 60,
+            "prices": {
+                "sedan": 10000,
+                "suv": 10000,
+                "truck": 10000
+            },
+            "includes": []
+        }
+    ],
+    "memberships": {
+        "ready": true,
+        "plans": [
+            {
+                "id": "sedan",
+                "name": "Sedans",
+                "note": "Compact cars, coupes & hatchbacks",
+                "price_cents": 6999
+            },
+            {
+                "id": "suv",
+                "name": "Mid-Size SUVs",
+                "note": "Crossovers, mid-size SUVs & small vans",
+                "price_cents": 7999
+            },
+            {
+                "id": "truck",
+                "name": "Trucks & Large SUVs",
+                "note": "Full-size SUVs, trucks & lifted vehicles",
+                "price_cents": 8999
+            }
+        ]
+    }
+}

@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #f4b400;
+  --color-gold-dark: #d99a00;
+  --color-gold-soft: #fff4cc;
+  --color-ink: #111111;
+  --color-ink-2: #3d3d3d;
+  --color-muted: #6b6b6b;
+  --color-line: #e7e3da;
+  --color-paper: #faf8f3;
+  --color-night: #0f0f0f;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-paper text-ink antialiased; }
+  ::selection { background: var(--color-gold); color: #000; }
+  :focus-visible { outline: 3px solid var(--color-gold); outline-offset: 2px; }
+}
+
+@utility container-x { margin-inline: auto; width: 100%; max-width: var(--container-6xl); padding-inline: 1.25rem; @media (width >= 40rem) { padding-inline: 2rem; } }
+@utility btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; border-radius: 9999px; padding: 0.875rem 1.5rem; font-size: 15px; font-weight: 700; transition: color .15s, background-color .15s, border-color .15s; }
+@utility btn-primary { @apply btn bg-gold text-black hover:bg-gold-dark; }
+@utility btn-dark { @apply btn bg-ink text-white hover:bg-black; }
+@utility btn-ghost { @apply btn border border-ink/15 bg-white text-ink hover:border-ink/40; }
+@utility btn-ghost-light { @apply btn border border-white/25 text-white hover:border-white/60; }
+@utility card { @apply rounded-[var(--radius-card)] border border-line bg-white; }
+
+@layer components {
+  .eyebrow { @apply text-xs font-bold uppercase tracking-[0.18em] text-gold-dark; }
+  .h-display { @apply text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl; text-wrap: balance; }
+  .h-section { @apply text-3xl font-extrabold tracking-tight sm:text-4xl; text-wrap: balance; }
+  .prose-pa { @apply text-[17px] leading-relaxed text-ink-2; }
+  .prose-pa p { @apply mb-4; }
+  .prose-pa a { @apply font-semibold text-ink underline decoration-gold decoration-2 underline-offset-4 hover:decoration-ink; }
+  .prose-pa strong { @apply font-semibold text-ink; }
+  .prose-pa ul, .prose-pa ol { @apply mb-5 space-y-2.5; }
+  .prose-pa h3 { @apply mt-6 mb-2 text-lg font-bold text-ink; }
+}
