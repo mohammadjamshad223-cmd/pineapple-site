@@ -13,7 +13,6 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: "Pineapple Autospa | Houston's Best Hand Car Wash & Detailing", template: "%s" },
   description: "Premium hand car wash and detailing in Houston, TX. North Houston & Montrose locations. Walk-ins welcome. Book online 24/7.",
-  icons: { icon: "/favicon.ico", apple: "/apple-touch-icon.png" },
   openGraph: { siteName: "Pineapple Autospa", type: "website", locale: "en_US" },
 };
 
