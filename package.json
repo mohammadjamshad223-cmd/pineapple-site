@@ -4,12 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "tsx scripts/db-setup.ts && next build",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
-    "db:setup": "psql \"\" -v ON_ERROR_STOP=1 -f db/schema.sql -f db/seed.sql",
+    "db:setup": "tsx scripts/db-setup.ts",
     "admin:create": "tsx scripts/create-admin.ts"
   },
   "dependencies": {

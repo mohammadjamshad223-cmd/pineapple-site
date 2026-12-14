@@ -17,7 +17,7 @@ It replaces the old Hostinger setup (static site + PHP API in `public_html/api/`
 ```
 npm install
 cp .env.example .env.local        # fill in DATABASE_URL at least; MAIL_DRIVER=log prints emails
-npm run db:setup                  # creates the tables + starting prices in DATABASE_URL
+npm run db:setup                  # empty DATABASE_URL → creates the tables + starting prices; otherwise does nothing (also runs on every build)
 npm run dev
 npm test                          # booking/payment/membership tests (WIPES the database in DATABASE_URL — use a test one)
 ```
@@ -27,7 +27,7 @@ See `.env.example`. Secrets live only in Vercel (Project → Settings → Enviro
 Use **Stripe test keys** on Preview deployments and live keys on Production only.
 
 ## Switch-over from Hostinger (in order)
-1. Vercel project + Postgres (Neon) database; `npm run db:setup` against it; set all env vars (test keys first).
+1. Vercel project + Postgres (Neon) database; the first build creates the tables by itself; set all env vars (test keys first).
 2. On a Preview deployment: book + join a membership with Stripe **test** cards; check emails and `/admin/`.
 3. In each shop's Stripe account, note the webhook endpoint `https://www.pineappleautospa.com/api/webhook.php?location=<shop>` and its signing secret → `STRIPE_WEBHOOK_SECRET_<SHOP>`. The URL stays the same, so Stripe needs no change.
 4. Switch-over day: turn online booking off in the old admin (Settings) and **wait 35 minutes** (the longest a Stripe checkout started on the old site stays open, so every payment in flight lands in the old database first). Then export the live database from Hostinger (phpMyAdmin → Export → SQL) and run
